@@ -1,3 +1,4 @@
 *.h5
 __Pycache__/  *.pyc  .DS_Store
 Env/
+Env/ __pycache__/  *.pyc  *.pkl .DS_Store
